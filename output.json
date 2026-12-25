@@ -1,0 +1,115 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "success",
+    "pages_crawled": [
+      "https://postman.com",
+      "https://postman.com/company/about-postman",
+      "https://postman.com/company/careers",
+      "https://postman.com/company/contact-us",
+      "https://postman.com/company/press-media",
+      "https://www.postman.com/company/contact-sales"
+    ],
+    "errors": [],
+    "data": {
+      "company_overview": "Postman is an API platform that simplifies the entire API lifecycle, from design and testing to monitoring and governance. It enables developers and teams to create, test, and manage APIs faster and more collaboratively.",
+      "target_audience": "Developers and API teams building and managing APIs.",
+      "contact_emails": [
+        "accommodations@postman.com",
+        "help@postman.com",
+        "info-jp@postman.com",
+        "info@postman.com"
+      ],
+      "leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO and co-founder",
+          "linkedin_url": "https://www.linkedin.com/in/abhinavasthana"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Co-founder",
+          "linkedin_url": "https://www.linkedin.com/in/ankit-sobti"
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Co-founder",
+          "linkedin_url": "https://in.linkedin.com/in/abhijitkane"
+        }
+      ],
+      "confidence_score": 0.9
+    },
+    "usage": {
+      "model": "openai/gpt-oss-20b",
+      "input_tokens": 3148,
+      "output_tokens": 751,
+      "estimated_cost_usd": 0.000806
+    }
+  },
+  {
+    "domain": "supabase.com",
+    "status": "success",
+    "pages_crawled": [
+      "https://supabase.com",
+      "https://supabase.com/solutions/innovation-teams",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/pricing"
+    ],
+    "errors": [],
+    "data": {
+      "company_overview": "Supabase is an open-source Postgres development platform that offers authentication, storage, real-time data, and auto-generated APIs. It enables developers to build and scale applications without managing infrastructure.",
+      "target_audience": "Supabase targets developers, startups, and enterprises building web and mobile applications who need a scalable Postgres backend.",
+      "contact_emails": [
+        "abuse@supabase.com",
+        "help-events@supabase.com",
+        "legal@supabase.com",
+        "privacy@supabase.com",
+        "security@supabase.com"
+      ],
+      "leadership": [
+        {
+          "name": "Seth",
+          "role": "Chief Innovation Officer",
+          "linkedin_url": null
+        }
+      ],
+      "confidence_score": 0.6
+    },
+    "usage": {
+      "model": "openai/gpt-oss-20b",
+      "input_tokens": 3181,
+      "output_tokens": 758,
+      "estimated_cost_usd": 0.000814
+    }
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "success",
+    "pages_crawled": [
+      "https://vapi.ai",
+      "https://vapi.ai/pricing"
+    ],
+    "errors": [],
+    "data": {
+      "company_overview": "Vapi builds advanced voice AI agents that enable businesses to automate appointment scheduling, customer support, and lead qualification. The platform provides orchestration, real‑time monitoring, and enterprise‑grade configurability for rapid deployment and continuous improvement.",
+      "target_audience": "Builders and enterprises looking to deploy scalable voice AI agents.",
+      "contact_emails": [],
+      "leadership": [
+        {
+          "name": "Jason Mitura",
+          "role": "VP of Software Development",
+          "linkedin_url": null
+        }
+      ],
+      "confidence_score": 0.7
+    },
+    "usage": {
+      "model": "openai/gpt-oss-20b",
+      "input_tokens": 1627,
+      "output_tokens": 406,
+      "estimated_cost_usd": 0.000423
+    }
+  }
+]
